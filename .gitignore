@@ -1,0 +1,13 @@
+/.env
+/storage/app.key
+/storage/database/*.sqlite
+/storage/database/*.sqlite-*
+/storage/logs/*.log
+/storage/cache/*
+!/storage/database/.gitignore
+!/storage/logs/.gitignore
+!/storage/cache/.gitignore
+/.idea
+/.vscode
+.DS_Store
+Thumbs.db
